@@ -1,0 +1,48 @@
+{
+  "categories": [
+    "RPG",
+    "射击",
+    "休闲",
+    "MOBA",
+    "策略"
+  ],
+  "games": [
+    {
+      "id": "f1988a643125",
+      "name": "赛博朋克 2077",
+      "exe_path": "D:/test.exe",
+      "category": "RPG",
+      "cover": "",
+      "notes": "测试游戏",
+      "last_played": "2026-06-14T15:18:15",
+      "added_date": "2026-06-14T15:14:07",
+      "tools": []
+    },
+    {
+      "id": "34594852de81",
+      "name": "星露谷物语",
+      "exe_path": "D:/test2.exe",
+      "category": "休闲",
+      "cover": "",
+      "notes": "像素农场",
+      "last_played": "",
+      "added_date": "2026-06-14T15:14:07",
+      "tools": []
+    },
+    {
+      "id": "727aeee3ad0b",
+      "name": "英雄联盟",
+      "exe_path": "D:/lol.exe",
+      "category": "MOBA",
+      "cover": "",
+      "notes": "",
+      "last_played": "",
+      "added_date": "2026-06-14T15:14:07",
+      "tools": []
+    }
+  ],
+  "settings": {
+    "sort_by": "name",
+    "customization": {}
+  }
+}
